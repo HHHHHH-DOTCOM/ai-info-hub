@@ -1,42 +1,41 @@
-# 每日情报晨报 · 2026-11-28
+# 每日情报晨报 · 2026-11-29
 
-> 共 572 条更新，覆盖 12 类关注点。生成于 2026/11/28 12:06:02
+> 共 474 条更新，覆盖 12 类关注点。生成于 2026/11/29 11:10:03
 
 ## ⏰ 即将截止
 
-- **1 天后截止** · [Global AI Builder’s Challenge](https://global-ai-builders-challenge.devpost.com) — Devpost 即将开始
-- **3 天后截止** · [CSC Winter Sparkathon](https://csc-winter-sparkathon.devpost.com) — Devpost 黑客松
-- **3 天后截止** · [#BuildHybridAI 2026](https://firebasehybridaihackathon.devpost.com) — Devpost 即将开始
-- **4 天后截止** · [ML Empowerment Build Challenge 4.0](https://ml-build-challenge-4.devpost.com) — Devpost 黑客松
-- **4 天后截止** · [Code for Change](https://code-for-change-global.devpost.com) — Devpost 黑客松
-- **7 天后截止** · [AI for Medicine: A Global Student Hackathon on the Future of Care](https://ai-for-medicine.devpost.com) — Devpost 黑客松
-- **7 天后截止** · [Kiroween 2026](https://kiroween.devpost.com) — Devpost 即将开始
-- **10 天后截止** · [SLAY HACKS](https://slayy-hacks.devpost.com) — Devpost 黑客松
-- **10 天后截止** · [Deck the Pixels](https://deckthepixels.devpost.com) — Devpost 黑客松
-- **10 天后截止** · [2026-2027 Fall ESE Senior Design](https://ese4500f26.devpost.com) — Devpost 黑客松
+- **2 天后截止** · [CSC Winter Sparkathon](https://csc-winter-sparkathon.devpost.com) — Devpost 黑客松
+- **2 天后截止** · [#BuildHybridAI 2026](https://firebasehybridaihackathon.devpost.com) — Devpost 即将开始
+- **3 天后截止** · [ML Empowerment Build Challenge 4.0](https://ml-build-challenge-4.devpost.com) — Devpost 黑客松
+- **3 天后截止** · [Code for Change](https://code-for-change-global.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [AI for Medicine: A Global Student Hackathon on the Future of Care](https://ai-for-medicine.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [Kiroween 2026](https://kiroween.devpost.com) — Devpost 即将开始
+- **9 天后截止** · [SLAY HACKS](https://slayy-hacks.devpost.com) — Devpost 黑客松
+- **9 天后截止** · [Deck the Pixels](https://deckthepixels.devpost.com) — Devpost 黑客松
+- **9 天后截止** · [2026-2027 Fall ESE Senior Design](https://ese4500f26.devpost.com) — Devpost 黑客松
+- **10 天后截止** · [Reddit’s Daily Games Hackathon](https://redditgameofday2026.devpost.com) — Devpost 黑客松
 
 ## ✦ AIGC 前沿
 
 - [AI Agents for Founders Challenge — HETIC 2026](https://ai-agents-founders-hetic-26.devpost.com) — 地点：Online · 赛期：Nov 04 - Dec 18, 2026 · 奖金：€ 997 · 报名：145 人 · 主题：Low/No Code / Machine Lea…  `Devpost 即将开始`
+- [刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开](https://www.qbitai.com/2026/11/513535.html) — 国产芯片训千亿大模型，终于有人把施工图纸摊开了  `量子位`
+- [豆包工作接入剪映插件实现一句话剪辑视频](https://www.woshipm.com/ai/6502216.html) — 剪映插件已默认接入一家字节系办公Agent的技能连接器。作者实测一句话唤起电脑客户端完成粗剪切片，却卡在积分消耗与智能包装的三次重试上。流程最终跑通，代价是豆包侧免费、剪映侧扣费…  `人人都是产品经理`
+- [开源「反转X」插件，帮你跳出信息茧房，避开中文X圈有毒文化！](https://www.woshipm.com/ai/6502240.html) — 作者开源的反转X插件按语言而非账号筛选信息流：马斯克和LeCun等人在发中文，中文博主反而说英文，辱骂直接屏蔽，回复框写中文自动译成英文。插件没有自己的服务器，文本只发给用户自选…  `人人都是产品经理`
 - [Claude Opus 5.6做出了史上最牛的PPT，直接杀死比赛？](https://www.woshipm.com/ai/6501916.html) — 一段提示词、42分钟，生成的不只是幻灯片，而是能交互、能探索的动态演示。这款作品在X上获千万浏览，背后是模型把视觉目标拆成可执行程序的能力。文章顺着代码生成这条线，看它如何把场景…  `人人都是产品经理`
-- [豆包工作上线剪映，口播剪辑有帮手了！](https://www.woshipm.com/ai/6501773.html) — 豆包工作把剪映接成了插件，作者请博主出了两道考题：口播粗剪与好物开箱包装。结论是粗剪已经能放心交出去，字幕包装还停在初级水平，缺的素材可以直接调 Seedance 2.5 生成。…  `人人都是产品经理`
-- [全球首个：联想为部分 Win11 商用电脑预装 OpenAI ChatGPT，企业登录最高可领 100 美元优惠额度](https://www.ithome.com/1/033/777.htm) — IT之家 11 月 28 日消息，据 Windows Latest 今日报道，联想成为全球首家在部分 Windows 11 商用电脑上预装 ChatGPT 的 PC 厂商。
- O…  `IT之家`
-- [给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打](https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work) — Anthropic has been trying to address accusations that the company’s chatbot Claude is sab…  `TechCrunch AI`
+- [DeepSeek Harness最夯玩法，让你做DIY Agent达人](https://www.woshipm.com/ai/6502222.html) — DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联…  `人人都是产品经理`
 - [OpenAI 和 Anthropic 在招什么样的营销人才？](https://www.woshipm.com/zhichang/6501777.html) — 一边是 AI 替代营销人的讨论，一边是 OpenAI 五十个营销岗位、Anthropic 十九个在招，年薪开到 23.9 万至 40 万美元。作者拆完招聘要求，归出五种共同能力，…  `人人都是产品经理`
-- [AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作](http://www.geekpark.net/news/374621) — OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密，并阻挠其…  `极客公园`
-- [用 AI 做视频，我把 Claude Opus 的能力塞进了这个 SKILL！](https://www.woshipm.com/ai/6501946.html) — 做AI视频，排版、配色、对字幕和动画往往比写稿更磨人。作者开源的Skill把分镜写进结构化文件，再交给代码完成排版、对时与渲染。一份文字稿能出带动画的讲解视频，还支持三种画幅同时…  `人人都是产品经理`
 
 ## ⚙ AIGC 技巧与做法
 
+- [开源「反转X」插件，帮你跳出信息茧房，避开中文X圈有毒文化！](https://www.woshipm.com/ai/6502240.html) — 作者开源的反转X插件按语言而非账号筛选信息流：马斯克和LeCun等人在发中文，中文博主反而说英文，辱骂直接屏蔽，回复框写中文自动译成英文。插件没有自己的服务器，文本只发给用户自选…  `人人都是产品经理`
 - [Claude Opus 5.6做出了史上最牛的PPT，直接杀死比赛？](https://www.woshipm.com/ai/6501916.html) — 一段提示词、42分钟，生成的不只是幻灯片，而是能交互、能探索的动态演示。这款作品在X上获千万浏览，背后是模型把视觉目标拆成可执行程序的能力。文章顺着代码生成这条线，看它如何把场景…  `人人都是产品经理`
-- [给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打](https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
 - [腾讯内测全新AI产品“Wally”](https://www.woshipm.com/ai/6501926.html) — 腾讯正在内测一款名为Wally的AI工程平台。它把仓库体检、知识地图、版本化SOP和云端隔离工厂连起来，让团队获得可规模化的AI交付能力。开发者仍可用熟悉的Coding Agen…  `人人都是产品经理`
-- [基元律动 Egg Alpha 004 盲测：不看跑分，拉进日常项目里验验货](https://www.woshipm.com/ai/6501654.html) — 基元律动挂出 Egg Alpha 004 盲测，页面不透露底座。作者把三件日常最容易卡壳的事丢进去：在 WorkBuddy 里调 CLI 排版、在小红书画布直出图文、单次提示词跑…  `人人都是产品经理`
-- [如何在Postgres上实现无需外部编排器的持久化工作流](https://www.infoq.cn/article/ASHxIY37Q9IFf52OWmo3?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
-- [Show HN: DragDropMath – Learn math by feel](https://dragdropmath.com) — Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical …  `Hacker News`
-- [想看看大家用Vibe Coding做了什么好玩的东西？](https://daily.zhihu.com/story/9794282) — <h2 c…  `知乎日报`
-- [🔥🔥开源接口平台 v6.5.3 发布](https://www.oschina.net/news/503870) — ApiGo 是一款在线接口开发和管理平台，多数据库插件化数据源框架、SQL2API 。支持 WorkBuddy、千问办公、Trea Work、豆包等 AI 办公平台 MCP 接入…  `开源中国`
+- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta) — Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to dr…  `Hacker News`
+- [如何构建并实践生产级 SRE Agent？｜AICon北京](https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输](https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏](https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [为何一些欧洲城堡喜欢建筑在悬崖峭壁等险峻的地方？](https://daily.zhihu.com/story/9794338) — <h2 c…  `知乎日报`
 
 ## ⚡ 全球 AI 黑客松
 
@@ -51,25 +50,14 @@
 
 ## ✂ 剪辑技巧
 
-- [豆包工作上线剪映，口播剪辑有帮手了！](https://www.woshipm.com/ai/6501773.html) — 豆包工作把剪映接成了插件，作者请博主出了两道考题：口播粗剪与好物开箱包装。结论是粗剪已经能放心交出去，字幕包装还停在初级水平，缺的素材可以直接调 Seedance 2.5 生成。…  `人人都是产品经理`
-
-## ♿ 残障大学生成长
-
-- [江西省残联举办学习贯彻党的二十届五中全会精神宣讲报告会](https://www.cdpf.org.cn/xwzx/dfdt1/45187f0803cc457e8f546b5b7a0ea3da.htm)  `中国残联·地方动态`
-- [广东省清远市残疾人康复中心开展亲子游学活动](https://www.cdpf.org.cn/xwzx/dfdt1/14a6d5a8eecb4f45a442add3bc566496.htm)  `中国残联·地方动态`
-- [广东省清远市残疾儿童康复服务定点机构班级区角活动创设专题业务培训举行](https://www.cdpf.org.cn/xwzx/dfdt1/51267b01fe2a42219b3fe0f9e146c1ff.htm)  `中国残联·地方动态`
-- [广东省惠州市博罗县残疾人康复中心开展家访活动](https://www.cdpf.org.cn/xwzx/dfdt1/3e5bc8ab39564bd280b64067912e2d90.htm)  `中国残联·地方动态`
-- [河北省持证残疾人基本状况调查培训班在石家庄召开](https://www.cdpf.org.cn/xwzx/dfdt1/cf65b930fb9d4240b9b20466f137ece0.htm)  `中国残联·地方动态`
-- [广东狮子会慰问梅州市梅县区困难残疾人家庭](https://www.cdpf.org.cn/xwzx/dfdt1/10934abc9bfa42e7987a0fb94edf417d.htm)  `中国残联·地方动态`
-- [广东省惠州市惠城区残联到芦洲镇开展助听器展示和维保服务活动](https://www.cdpf.org.cn/xwzx/dfdt1/2f1076d352b145cab970d485bf10956f.htm)  `中国残联·地方动态`
-- [广东省残联举行2026年第5次党组理论学习中心组学习研讨会](https://www.cdpf.org.cn/xwzx/dfdt1/4bfe236cea8d4318b8a232a23bad6872.htm)  `中国残联·地方动态`
+- [豆包工作接入剪映插件实现一句话剪辑视频](https://www.woshipm.com/ai/6502216.html) — 剪映插件已默认接入一家字节系办公Agent的技能连接器。作者实测一句话唤起电脑客户端完成粗剪切片，却卡在积分消耗与智能包装的三次重试上。流程最终跑通，代价是豆包侧免费、剪映侧扣费…  `人人都是产品经理`
 
 ## ◈ 实习机会
 
 - [运营支持实习生](https://www.shixiseng.com/intern/inn_j9hpm42bopc4)  `实习僧·运营实习`
 - [作者运营实习生](https://www.shixiseng.com/intern/inn_ni9khbfi0k0p)  `实习僧·运营实习`
 - [数据产品实习生](https://www.shixiseng.com/intern/inn_anir9kibb5ct)  `实习僧·产品实习`
-- [公关实习生（影视游戏宣传向）](https://www.shixiseng.com/intern/inn_zjalfsoe931n)  `实习僧·影视实习`
+- [韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会](https://www.ithome.com/1/034/020.htm) — IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等…  `IT之家`
 - [小红书运营（每周实习天）](https://www.shixiseng.com/intern/inn_wh5xmjigtorq)  `实习僧·运营实习`
 - [业务运营助理](https://www.shixiseng.com/intern/inn_jhzqbw2rc5uy)  `实习僧·运营实习`
 
@@ -77,12 +65,6 @@
 
 - [中国船舶沪东中华签署2艘17.4万方LNG运输船建造合同 [11-26]](http://www.sasac.gov.cn/n2588025/n2588124/c36249352/content.html)  `国务院国资委`
 - [山东省属企业守护万家温暖 [11-26]](http://www.sasac.gov.cn/n2588025/n2588129/c36248758/content.html)  `国务院国资委`
-- [中广核广东台山核电项目3号机组主体工程开工 [11-27]](http://www.sasac.gov.cn/n2588025/n2588124/c36252461/content.html)  `国务院国资委`
-- [【迎峰度冬 能源保供】中国大唐全力守护电力热力供应安全 [11-27]](http://www.sasac.gov.cn/n2588025/n2588124/c36253617/content.html)  `国务院国资委`
-- [安徽省能源集团持续打好能源保供与新能源项目攻坚战 [11-27]](http://www.sasac.gov.cn/n2588025/n2588129/c36254017/content.html)  `国务院国资委`
-- [新华网客户端：坦赞铁路，50年后再出发 [11-27]](http://www.sasac.gov.cn/n2588025/n2588139/c36253637/content.html)  `国务院国资委`
-- [长八甲火箭成功发射卫星互联网低轨30组卫星 [11-27]](http://www.sasac.gov.cn/n2588025/n2588124/c36253214/content.html)  `国务院国资委`
-- [保民生 中国海油增产增供柴油 [11-26]](http://www.sasac.gov.cn/n2588025/n2588124/c36249248/content.html)  `国务院国资委`
 
 ## 🎓 戏影考研·985
 
@@ -97,35 +79,40 @@
 
 ## ◆ 大厂活动·比赛
 
+- [刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开](https://www.qbitai.com/2026/11/513535.html) — 国产芯片训千亿大模型，终于有人把施工图纸摊开了  `量子位`
 - [AI短剧，正把游戏踹下吸金王座](https://www.woshipm.com/share/6501940.html) — 网易游戏收入同比下降，丁磊把原因指向短剧对用户注意力的挤压。腾讯也在担心智能体绕开超级入口，动摇广告、分发和交易的地基。文章顺着财报数据和用户时长变化，看AI短剧如何把一门年入三…  `人人都是产品经理`
 - [AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作](http://www.geekpark.net/news/374621) — OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密，并阻挠其…  `极客公园`
 - [腾讯内测全新AI产品“Wally”](https://www.woshipm.com/ai/6501926.html) — 腾讯正在内测一款名为Wally的AI工程平台。它把仓库体检、知识地图、版本化SOP和云端隔离工厂连起来，让团队获得可规模化的AI交付能力。开发者仍可用熟悉的Coding Agen…  `人人都是产品经理`
-- [热门中概股美股盘前普涨，哔哩哔哩涨近8%](https://www.36kr.com/newsflashes/4088009622665860) — 36氪获悉，热门中概股美股盘前普涨，截至发稿，哔哩哔哩涨近8%，蔚来、爱奇艺、知乎涨超5%，阿里巴巴、小鹏集团涨超4%，京东、理想汽车涨超3%，拼多多、百度涨超2%。  `36氪·快讯`
-- [11种开锁方式、支持隐秘求救 小米新门锁到手1199元](https://news.mydrivers.com/1/1169/1169224.htm) — 快科技11月27日消息， 小米智能门锁5单摄版发布，新品到手价1199元，于今日20:00开启预售，支持2K智能猫眼、微信音视频对讲和11种开锁方式。 新品建议零售价1399元，…  `快科技`
-- [小米单季研发砸92亿：手机均价1486元一台、汽车22.5万一辆](https://news.mydrivers.com/1/1169/1169251.htm) — 快科技11月28日消息，本周小米正式对外发布最新季度财报，2026年第三季度业绩数据显示，公司当期总营收达到1072亿元，经调整净利润录得49亿元。 财报披露，小米新能源汽车及A…  `快科技`
-- [战火起！继小微、小豆后，腾讯「小元」也要来了](https://www.woshipm.com/ai/6501924.html) — 个人AI助理的战火从微信小微烧到字节小豆，如今腾讯元宝团队也开始招募「小元」体验官。问卷里问的是常用AI产品、听说过的个人助手，还有50分钟访谈意向。文章顺着招募信息，推演这款原…  `人人都是产品经理`
-- [CounterPoint：京东方若合并维信诺，AMOLED 面板份额将位列第二仅次三星显示](https://www.ithome.com/1/033/811.htm) — IT之家 11 月 28 日消息，据 CounterPoint 分析，若京东方（BOE）推进对维信诺（Visionox）的收购并完成合并，两家公司在 AMOLED 面板出货市场的…  `IT之家`
+- [AI 健康的三种“疗法”：京东筑基、字节解绑、阿里融合](https://www.woshipm.com/ai/6502170.html) — 阿里健康、字节、京东健康近期动作频频，共同宣告医疗赛道“流量为王”时代终结。从京东深耕新药供应链，到字节拆分小荷押注AI医疗，再到阿里健康定位“AI健康管家”，巨头们正将AI能力…  `人人都是产品经理`
+- [美团想起来自己是开公司的了](https://www.woshipm.com/share/6502034.html) — 昨天晚上美团发了三季报，去年同期亏186亿，今年同期赚近21亿，已是连续第二个季度盈利。订单量还在降，客单价却回升：补贴退坡让亏本单自然消失，营销费用少花68亿，投资估值又添一笔…  `人人都是产品经理`
+- [华为还是没忘了我们这些“穷哥们”](https://news.mydrivers.com/1/1169/1169366.htm) — 余文乐在一档节目里讲过自己发病时的样子：开车手抖、冒冷汗、喘不上气，只能把车靠边停下。那之后，他不太敢开车了。 热搜底下不少人留言说“我也是”。按国内躯体症状障碍约4.5%的患病…  `快科技`
+- [联合华为鸿蒙突击队深度调优！WPS鸿蒙移动端安装量达8219万](https://news.mydrivers.com/1/1169/1169365.htm) — 快科技11月29日消息，日前，2026开源鸿蒙技术大会在南京举行，金山办公研发总监陈旺在会上公布了WPS鸿蒙版的最新进展。 截至目前， WPS鸿蒙移动端安装量已达8219万，PC…  `快科技`
 
 ## ▶ AI 应用开发竞赛
 
+- [刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开](https://www.qbitai.com/2026/11/513535.html) — 国产芯片训千亿大模型，终于有人把施工图纸摊开了  `量子位`
+- [AI短剧，正把游戏踹下吸金王座](https://www.woshipm.com/share/6501940.html) — 网易游戏收入同比下降，丁磊把原因指向短剧对用户注意力的挤压。腾讯也在担心智能体绕开超级入口，动摇广告、分发和交易的地基。文章顺着财报数据和用户时长变化，看AI短剧如何把一门年入三…  `人人都是产品经理`
+- [豆包工作接入剪映插件实现一句话剪辑视频](https://www.woshipm.com/ai/6502216.html) — 剪映插件已默认接入一家字节系办公Agent的技能连接器。作者实测一句话唤起电脑客户端完成粗剪切片，却卡在积分消耗与智能包装的三次重试上。流程最终跑通，代价是豆包侧免费、剪映侧扣费…  `人人都是产品经理`
+- [开源「反转X」插件，帮你跳出信息茧房，避开中文X圈有毒文化！](https://www.woshipm.com/ai/6502240.html) — 作者开源的反转X插件按语言而非账号筛选信息流：马斯克和LeCun等人在发中文，中文博主反而说英文，辱骂直接屏蔽，回复框写中文自动译成英文。插件没有自己的服务器，文本只发给用户自选…  `人人都是产品经理`
+- [DeepSeek Harness最夯玩法，让你做DIY Agent达人](https://www.woshipm.com/ai/6502222.html) — DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联…  `人人都是产品经理`
 - [用 AI 做视频，我把 Claude Opus 的能力塞进了这个 SKILL！](https://www.woshipm.com/ai/6501946.html) — 做AI视频，排版、配色、对字幕和动画往往比写稿更磨人。作者开源的Skill把分镜写进结构化文件，再交给代码完成排版、对时与渲染。一份文字稿能出带动画的讲解视频，还支持三种画幅同时…  `人人都是产品经理`
 - [Claude Artifacts放大招：支持一键安装为Mac和Windows桌面应用](https://www.woshipm.com/ai/6501928.html) — Artifacts从对话框里的一段交互内容，变成带独立图标和窗口的桌面应用。开发者用自然语言生成工具后，从分享菜单一键安装，无需打包签名；应用沿用Claude账户，授权后可调用通…  `人人都是产品经理`
-- [教你用WorkBuddy制作GIS交互地图网页](https://www.woshipm.com/ai/6501767.html) — 上周有读者提需求，想知道地图网页怎么做。老马从装 interactive-map-builder 这个 Skill 讲起，准备地点数据、四轮迭代调样式，最后交付一个可分享的园区地…  `人人都是产品经理`
+- [AI创新项目在企业端怎么落地？——我理解的本体论](https://www.woshipm.com/ai/6501579.html) — AI冲击下，行业不会消失而是升级。作者结合零售归因分析和企业ELN培训平台两个实战项目，复盘如何抛开技术炫技，回归业务本源，用「人货场时」拆解经营、用「人知识动作结果」重构培训，…  `人人都是产品经理`
 
 ## ◉ AI 3D / 游戏开发
 
 - [《最终幻想7》新作过审！定档2027年4月8日发售](https://www.gamersky.com/news/202611/2251211.shtml)  `游民星空`
 - [NVIDIA显卡限制惨遭破解：8GB显存秒变80GB](https://www.3dmgame.com/news/202611/3959967.html)  `3DM 游戏网`
 - [设计 超简短的独立游戏开发教学 Ep.05~06](https://www.indienova.com/indie-game-development/super-short-indie-game-dev-tips-ep-05-06)  `indienova`
+- [Global Game Jam 2018 记录（中）](https://www.indienova.com/indie-game-news/story-of-our-ggj-2018-part2)  `indienova`
+- [2019 CIGA Gamejam 回顾[ 从来处归 ]](https://www.indienova.com/indie-game-development/2019-ciga-gamejam-recap)  `indienova`
 - [《哈利波特》剧集首曝片段 但粉丝评价两极分化](https://www.3dmgame.com/news/202611/3960184.html)  `3DM 游戏网`
 - [一个女人毁了一切！网友痛批《GTA6》为何这么烂](https://www.3dmgame.com/news/202611/3960945.html)  `3DM 游戏网`
-- [资讯 本周 Steam 值得关注的游戏 11.23 - 11.29（三）](https://www.indienova.com/indie-game-news/guide-2026-1123-1129-part-3)  `indienova`
-- [NOVA海外独立游戏见闻 Vol.162](https://www.indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-162)  `indienova`
-- [本周 Steam 值得关注的游戏 03.03 - 03.09（三）](https://www.indienova.com/indie-game-news/guide-2025-0303-0309-part-3)  `indienova`
+- [本周 Steam 值得关注的游戏 01.03 - 01.09](https://www.indienova.com/indie-game-news/guide22-0103-0109)  `indienova`
 
 ## ❖ AI 影游·互动影像
 
 - [红色文化创意设计专项](https://www.cdec.org.cn/articleDetail/2542)  `好创意数字艺术大赛`
-- [《蓝皮书》在第83届威尼斯国际电影节华语电影全球推广活动首发现场](https://art.pku.edu.cn/lbtp/1542d1932d5d420b802815d9bf52e2be.htm)  `北京大学艺术学院·动态`
 - [AI短剧，正把游戏踹下吸金王座](https://www.woshipm.com/share/6501940.html) — 网易游戏收入同比下降，丁磊把原因指向短剧对用户注意力的挤压。腾讯也在担心智能体绕开超级入口，动摇广告、分发和交易的地基。文章顺着财报数据和用户时长变化，看AI短剧如何把一门年入三…  `人人都是产品经理`
+- [《蓝皮书》在第83届威尼斯国际电影节华语电影全球推广活动首发现场](https://art.pku.edu.cn/lbtp/1542d1932d5d420b802815d9bf52e2be.htm)  `北京大学艺术学院·动态`
 - [第2届数智音舞创新专项赛丨第20届好创意 03-25 2026](https://www.cdec.org.cn/articleDetail/2291)  `好创意数字艺术大赛`
