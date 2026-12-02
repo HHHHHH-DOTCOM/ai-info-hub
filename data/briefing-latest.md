@@ -1,41 +1,41 @@
-# 每日情报晨报 · 2026-12-01
+# 每日情报晨报 · 2026-12-03
 
-> 共 521 条更新，覆盖 12 类关注点。生成于 2026/12/1 19:05:27
+> 共 574 条更新，覆盖 12 类关注点。生成于 2026/12/3 01:43:35
 
 ## ⏰ 即将截止
 
-- **1 天后截止** · [ML Empowerment Build Challenge 4.0](https://ml-build-challenge-4.devpost.com) — Devpost 黑客松
-- **1 天后截止** · [Code for Change](https://code-for-change-global.devpost.com) — Devpost 黑客松
-- **3 天后截止** · [Creators AI Winter Challenge ](https://creators-ai-winter-challenge.devpost.com) — Devpost 黑客松
-- **4 天后截止** · [AI for Medicine: A Global Student Hackathon on the Future of Care](https://ai-for-medicine.devpost.com) — Devpost 黑客松
-- **4 天后截止** · [Kiroween 2026](https://kiroween.devpost.com) — Devpost 即将开始
-- **6 天后截止** · [The Dawn of Superintelligence | Kaya AI Grand Challenge ](https://kaya-ai-grand-challenge.devpost.com) — Devpost 即将开始
-- **6 天后截止** · [Zyrelyx Global AI Hackathon](https://zyrelyx-global-ai-hackathon.devpost.com) — Devpost 黑客松
-- **7 天后截止** · [SLAY HACKS](https://slayy-hacks.devpost.com) — Devpost 黑客松
-- **7 天后截止** · [Deck the Pixels](https://deckthepixels.devpost.com) — Devpost 黑客松
-- **7 天后截止** · [2026-2027 Fall ESE Senior Design](https://ese4500f26.devpost.com) — Devpost 黑客松
+- **2 天后截止** · [Creators AI Winter Challenge ](https://creators-ai-winter-challenge.devpost.com) — Devpost 黑客松
+- **3 天后截止** · [AI for Medicine: A Global Student Hackathon on the Future of Care](https://ai-for-medicine.devpost.com) — Devpost 黑客松
+- **3 天后截止** · [Kiroween 2026](https://kiroween.devpost.com) — Devpost 即将开始
+- **5 天后截止** · [The Dawn of Superintelligence | Kaya AI Grand Challenge ](https://kaya-ai-grand-challenge.devpost.com) — Devpost 即将开始
+- **5 天后截止** · [Zyrelyx Global AI Hackathon](https://zyrelyx-global-ai-hackathon.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [SLAY HACKS](https://slayy-hacks.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [Deck the Pixels](https://deckthepixels.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [2026-2027 Fall ESE Senior Design](https://ese4500f26.devpost.com) — Devpost 黑客松
+- **7 天后截止** · [Reddit’s Daily Games Hackathon](https://redditgameofday2026.devpost.com) — Devpost 黑客松
+- **9 天后截止** · [AI OpenBuild](https://ai-openbuild.devpost.com) — Devpost 黑客松
 
 ## ✦ AIGC 前沿
 
 - [AI Agents for Founders Challenge — HETIC 2026](https://ai-agents-founders-hetic-26.devpost.com) — 地点：Online · 赛期：Nov 04 - Dec 18, 2026 · 奖金：€ 997 · 报名：145 人 · 主题：Low/No Code / Machine Lea…  `Devpost 即将开始`
-- [48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会](https://www.ifanr.com/1696839?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 从南京到深圳，7 个小时的火车旅程里，两个来自南京航空航天大学的大二学生给自己安排了一项学习任务：如何开发一个能够指挥机器人干活的 Agent。 在此之前，两人接触过模型训练，但…  `爱范儿`
-- [刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了](https://www.ifanr.com/1696778?amp%3Butm_medium=rss&amp%3Butm_campaign=) — AI 行业最激进的两家公司，罕见地在同一天讨论起了如何限制 AI 的发展速度。 就在刚刚，Anthropic CEO Dario Amodei 发表长文《We Must Pace…  `爱范儿`
-- [Claude 连生图模型都没有，为什么能做出史上最牛 PPT](https://www.ifanr.com/1696529?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 前几天，一份由 Claude Opus 5.6 做出来的交互式 PPT 在海外社交平台彻底刷屏，名字叫《The Last Boring Slide》（最后一份无聊的幻灯片）。 电…  `爱范儿`
-- [早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价](https://www.ifanr.com/1696015?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 曝 iPhone Duo 小幅减产 Claude 宣布推迟新模型训练 苹果推出五款红色特别版，HomePod mini 2 换上红色织网和电源线 教育部要求将 AI 素养纳入中小…  `爱范儿`
-- [把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了](https://www.qbitai.com/2026/12/514133.html) — 梗图、论文、CAD工程图全能重绘，还能拆开改  `量子位`
-- [突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时](https://www.ifanr.com/1696846?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 密码学不存在了？ 当 AI 开始具备解决前沿数学难题的能力，我们今天依赖的互联网安全体系还能维持多久？ 过去两天，整个科技圈都在担心一件事：AI 是不是已经破解了互联网的加密系统…  `爱范儿`
-- [Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速](http://www.geekpark.net/news/374731) — 作者｜宇航猿 编辑｜靖宇 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给…  `极客公园`
+- [OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口](https://www.ithome.com/1/036/035.htm) — IT之家 12 月 2 日消息，据外媒 CNET 今天报道， OpenAI 正在向 ChatGPT Plus 订阅用户 、 企业版用户及欧洲地区用户开放 Dots 智能体 ，未来…  `IT之家`
+- [张一鸣，用豆包重启100亿收购的元宇宙？](https://www.woshipm.com/ai/6504350.html) — 不知道还有多少人记得元宇宙？ 五年前，它在科技圈的火爆程度，不亚于今天的AI。扎克伯格甚至把Facebook的公司名字改成了Meta，张一鸣也豪掷近100亿元收购了PICO。 几…  `人人都是产品经理`
+- [Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化](https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [Kimi 卖断货、元宝被削、OpenAI 撤了收银台：AI 变现卡在哪一层](https://www.woshipm.com/ai/6504182.html) — AI 商业化没有现成答案，广告、订阅、API、硬件四条路各有天花板。豆包与千问做站内闭环，元宝与 OpenAI 做导购跳转，分野不在 AI 能力，而在交易基础设施的禀赋。本文以豆…  `人人都是产品经理`
+- [DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性](https://www.oschina.net/news/503972) — DeepSeek 开源了一套能在华为昇腾上跑的生产级推理代码。关键不止是"能跑"，是它跑在真实业务流量上，而且给出了收入数字。 昨天晚间，DeepSeek 官方发布了开源公告，开…  `开源中国`
+- [影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车](https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus) — OpenAI is also updating ChatGPT mobile app's design with a tab for dots  `TechCrunch AI`
 
 ## ⚙ AIGC 技巧与做法
 
-- [Claude 连生图模型都没有，为什么能做出史上最牛 PPT](https://www.ifanr.com/1696529?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 前几天，一份由 Claude Opus 5.6 做出来的交互式 PPT 在海外社交平台彻底刷屏，名字叫《The Last Boring Slide》（最后一份无聊的幻灯片）。 电…  `爱范儿`
-- [10 个 UI 按钮动效参数，复制 Prompt 就能用！](https://www.woshipm.com/ucd/6503171.html) — 按钮很小，但点下去有没有反馈，直接决定产品手感。文中整理了十种常见按钮动效：磁吸、弹性开关、跟手波纹、复选框、按压回弹、点赞、箭头推进、加载、成功确认、玻璃光泽，每种都给了参数、…  `人人都是产品经理`
-- [Cursor 改名为 Grok Build，重写后的新版本速度最高提升到 10 倍](https://www.oschina.net/news/503953/cursor-is-now-grok-build) — Cursor 这个名字没有了。11 月 30 日，它改名叫 Grok Build。 官方公告的原话是："今天，我们把 SpaceXSI 和 Cursor 的 AI 编程产品归到一…  `开源中国`
-- [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) — OpenAI proposes a starting point for shared AI safety standards to help ensure people rem…  `OpenAI News`
-- [封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了](https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
-- [微语 5.4.0 发布 - 开源智能客服](https://www.oschina.net/news/503941) — 微语是基于AI全新打造的一款开源企业级多租户团队智能协同平台，提供一站式客户服务解决方案/客服中心/联络中心，能够显著提高内部员工和外部客户沟通效率。 企业IM、智能客服、企业知…  `开源中国`
-- [QuotaPanel v0.3.0 升级不用再去官网下载安装包](https://www.oschina.net/news/503935) — QuotaPanel 0.3.0：应用内升级、额度长图分享、第 17 个来源 OpenDesign。 QuotaPanel 是一个桌面面板，把 Claude、Codex、Curs…  `开源中国`
-- [AI 产品上线后，第一批用户从哪里来？](https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化](https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
+- [Claude 被封，Step 5 救场！做图写代码真有点夯](https://www.woshipm.com/ai/6504258.html) — Claude 账号被封，作者把长文转小某书图文这套活儿搬进本地成稿台，顺手把 Step 5 配进 StepCode，一边让它做卡片设计，一边让它照着既有功能写出自定义插图，全程 …  `人人都是产品经理`
+- [装AI插件的赶紧查！假Claude Code专偷Windows密码：连安全扫描器都被骗了](https://news.mydrivers.com/1/1170/1170376.htm) — 快科技12月2日消息，随着AI编程工具越来越流行，网络犯罪分子也开始盯上了相关插件生态。 网络安全公司AIR Security近日发现了一场名为TrojanPony的恶意软件传播…  `快科技`
+- [Verre 0.5.1 发布：14MB 原生 Rust 的 AI 编程 CLI 统一客户端](https://www.oschina.net/news/503963) — Verre 0.5.1 现已正式发布。Verre（法语“玻璃”）是一个基于 Rust 与系统原生 WebView（Tauri 2）构建的轻量级开源客户端（主程序约 14 MB，无…  `开源中国`
+- [AI Coding开始改造软件生产方式](https://www.woshipm.com/ai/6504202.html) — 代码写得快了十倍，企业效率却没跟上。阿里云在码上 2027 大会上把问题摊开：Coding 单个任务的 token 消耗是写周报的 30 到 50 倍，瓶颈不在模型，而在 Har…  `人人都是产品经理`
+- [Cappy Agent 正式发布：让企业数据分析更简单、更智能](https://www.oschina.net/news/503998) — 2026 年 11 月 26 日，飞轮科技正式发布企业数据分析 Agent Cappy。Cappy 用自然语言沉淀和复用业务规则，支持数据团队统一部署，提供 Web、IM、MCP…  `开源中国`
+- [独立开发者创造的“开源PS”，在 Photoshop 兼容性上测出了六个程序里的最高分](https://www.oschina.net/news/503990/patchy-image-editor) — Patchy 是一个独立开发者做的开源图像编辑器，支持在 Windows、macOS、Linux 和浏览器运行。定位很明确——冲着游戏美术和像素画去的，但核心卖点是兼容原生 PS…  `开源中国`
+- [东南亚怎么付？看完六个国家，再看印尼支付。](https://www.woshipm.com/share/6504020.html) — 从新加坡PayNow到印尼QRIS，东南亚六国支付入口差异显著。本文沿市场、消费、出海到清算路径，拆解一笔印尼支付如何确认与到账，对比六国场景选择，并剖析中企出海收款的六类生意与…  `人人都是产品经理`
 
 ## ⚡ 全球 AI 黑客松
 
@@ -50,36 +50,33 @@
 
 ## ✂ 剪辑技巧
 
-- [腾讯上线「WorkRally」硬刚即梦：视频生成0积分！](https://www.woshipm.com/ai/6503319.html) — 腾讯把 WorkRally 从机构量产工具改成了所有创作者都能用的 AI 工作台，视频生成 0 积分。作者把腾讯和字节两边的时间线捋了一遍，用六个维度比了产品和流水线，说清硬刚到…  `人人都是产品经理`
+- [影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车](https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
 
 ## ♿ 残障大学生成长
 
-- [中国残联关于全国残疾人辅助器具服务系统模块建设项目的采购结果公示](https://www.cdpf.org.cn/ywpd/kf/gzdt4/d511e45f4e484e04b7a9e174cc3338f1.htm)  `中国残联·业务动态`
-- [“聚力帮扶·助残增收”重庆残疾人文创及农村特色产品集中亮相创博会](https://www.cdpf.org.cn/xwzx/dfdt1/3818ecf0e8574ccfbb52524b0409a099.htm)  `中国残联·地方动态`
-- [吉林省残联举办2026年度第2期全省残疾人体育健身指导员线上培训班](https://www.cdpf.org.cn/xwzx/dfdt1/252063340a2d4f91956f85b568cb69a5.htm)  `中国残联·地方动态`
-- [辽宁部署落实《第三期国家手语和盲文规范化行动计划(2026-2030年)》](https://www.cdpf.org.cn/xwzx/dfdt1/792d077aed124bcd8c2fee44d24ecc70.htm)  `中国残联·地方动态`
-- [2026年吉林省残联统计工作培训班在长春召开](https://www.cdpf.org.cn/xwzx/dfdt1/aaa67d3197c147dc8a802dc2e506c7ba.htm)  `中国残联·地方动态`
-- [海南省残联举办党的二十届五中全会精神专题辅导会](https://www.cdpf.org.cn/xwzx/dfdt1/a6b24277ad8f47e8a07396a9cc821aa0.htm)  `中国残联·地方动态`
-- [2026年湖南省助残服务机构宣传培训班在长沙举办](https://www.cdpf.org.cn/xwzx/dfdt1/2078373de6f346608629cc3b5774d9b1.htm)  `中国残联·地方动态`
-- [辽宁省实现残疾人服务标准化工作重要突破](https://www.cdpf.org.cn/xwzx/dfdt1/c7b7c3bc43214040a879c75a76672498.htm)  `中国残联·地方动态`
+- [山海协作架起暖心桥 微改造畅通残疾人居家幸福路——贵州黔南州2026年度粤黔东西部协作残疾人家庭无障碍改造项目圆满收官](https://www.cdpf.org.cn/xwzx/dfdt1/bfd987012dbe4365b92aa3351533d936.htm)  `中国残联·地方动态`
+- [有爱无碍·翼路同行——湖南长沙机场客运服务部团总支走进省残联 共话无障碍航空出行](https://www.cdpf.org.cn/xwzx/dfdt1/aeaada28eb604e53a78176e86e8a7ae9.htm)  `中国残联·地方动态`
+- [湖南湘西保靖县：无障碍改造验收，请残疾人代表到场“找茬”](https://www.cdpf.org.cn/xwzx/dfdt1/1897383e5a7a46cdbdb4a268c3eb6154.htm)  `中国残联·地方动态`
+- [自助互助 温暖同行——天津市宁河区成功举办2026年稳定期精神残疾人自助互助康复服务活动](https://www.cdpf.org.cn/xwzx/dfdt1/8e4ae873381d444fbf2f9c149883b301.htm)  `中国残联·地方动态`
+- [爱可声传递 山海情相连——广州市残疾人福利基金会向贵州黔南州捐赠135台助听器](https://www.cdpf.org.cn/xwzx/dfdt1/edbe1e80c62c4eb0af0c5b7f8248b847.htm)  `中国残联·地方动态`
+- [山海携手传大爱 扶残助困暖民心——民盟中山市委会赴贵州毕节七星关区开展助残扶困活动](https://www.cdpf.org.cn/xwzx/dfdt1/9f66ad37568d42daaf20fd661c664ae1.htm)  `中国残联·地方动态`
+- [筑牢涉残安全防线 守护民生平安底线——贵州毕节七星关区残联开展涉残领域消防安全防控专题培训](https://www.cdpf.org.cn/xwzx/dfdt1/d65c4bd1ae954bb6adfb6d53c622d9ef.htm)  `中国残联·地方动态`
+- [海南省残联召开党组（扩大）会议 专题传达学习省委八届十次全会精神 研究部署贯彻落实措施](https://www.cdpf.org.cn/xwzx/dfdt1/1ba3e69c87004d9fa0945cc48d3afdd6.htm)  `中国残联·地方动态`
 
 ## ◈ 实习机会
 
-- [战略实习生](https://www.shixiseng.com/intern/inn_ulhecr5o3ipk)  `实习僧·AI 实习`
-- [元宇宙实习生（建模/游戏引擎）](https://www.shixiseng.com/intern/inn_0duq6erkoekj)  `实习僧·游戏实习`
-- [摩尔线程张建中：预计年内推出基于“花港”架构的全功能 GPU 产品](https://www.ithome.com/1/035/164.htm) — IT之家 12 月 1 日消息，据《科创板日报》报道，摩尔线程董事长、总经理张建中今日在业绩会上表示， 预计年内推出基于“花港”架构的全功能 GPU 产品 ，公司坚定看好中国本土…  `IT之家`
-- [私域运营（销售管理）](https://www.shixiseng.com/intern/inn_u8lbpotgciig)  `实习僧·运营实习`
+- [频道运营实习生](https://www.shixiseng.com/intern/inn_lfzbxkglduim)  `实习僧·运营实习`
 
 ## ⛨ 考公·考编·央国企
 
-- [经济参考报：第九届中国企业论坛今日在京举行 [12-01]](http://www.sasac.gov.cn/n2588025/n2588139/c36274109/content.html)  `国务院国资委`
-- [新华社：第九届中国企业论坛在京举行 [12-01]](http://www.sasac.gov.cn/n2588025/n2588119/c36274036/content.html)  `国务院国资委`
-- [歼35A飞抵珠海 将首次静态展出 [12-01]](http://www.sasac.gov.cn/n2588025/n2588124/c36270028/content.html)  `国务院国资委`
-- [西成铁路郎木寺站特大桥合龙 [12-01]](http://www.sasac.gov.cn/n2588025/n2588124/c36256953/content.html)  `国务院国资委`
-- [山东省属企业密集签约中科曙光 [12-01]](http://www.sasac.gov.cn/n2588025/n2588129/c36269067/content.html)  `国务院国资委`
-- [新华社：第九届中国企业论坛在京举行](http://www.sasac.gov.cn/n2588025/n2588139/c36274036/content.html)  `国资委·央企动态`
-- [第十二届“国企好新闻”推介作品揭晓 [12-01]](http://www.sasac.gov.cn/n2588025/n2588119/c36267518/content.html)  `国务院国资委`
-- [【迎峰度冬 能源保供】寒潮下的 “煤” 好守护 [12-01]](http://www.sasac.gov.cn/n2588025/n2588124/c36267143/content.html)  `国务院国资委`
+- [经济参考报：战略引领 向“新”进发 [12-02]](http://www.sasac.gov.cn/n2588025/n2588139/c36283753/content.html)  `国务院国资委`
+- [第一财经：建设现代化产业体系，国资委提出106项产业发展行动 [12-02]](http://www.sasac.gov.cn/n2588025/n2588139/c36278226/content.html)  `国务院国资委`
+- [新华财经：从规模扩张到结构优化 中国企业正重塑竞争力 [12-02]](http://www.sasac.gov.cn/n2588025/n2588139/c36277801/content.html)  `国务院国资委`
+- [中新网：中央企业研发投入已连续四年突破万亿元 [12-02]](http://www.sasac.gov.cn/n2588025/n2588139/c36278075/content.html)  `国务院国资委`
+- [新华视点：第九届中国企业论坛在京举行 [12-02]](http://www.sasac.gov.cn/n2588025/n2588139/c36277852/content.html)  `国务院国资委`
+- [巢马高铁马鞍山长江公铁大桥建成投用 [12-02]](http://www.sasac.gov.cn/n2588025/n2588124/c36275316/content.html)  `国务院国资委`
+- [南水北调中线工程启动2026—2027年度冰期输水工作 [12-02]](http://www.sasac.gov.cn/n2588025/n2588124/c36277724/content.html)  `国务院国资委`
+- [安徽省能源集团规模化发展清洁能源为制造业发展注入绿色动能 [12-02]](http://www.sasac.gov.cn/n2588025/n2588129/c36275673/content.html)  `国务院国资委`
 
 ## 🎓 戏影考研·985
 
@@ -94,40 +91,42 @@
 
 ## ◆ 大厂活动·比赛
 
-- [48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会](https://www.ifanr.com/1696839?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 从南京到深圳，7 个小时的火车旅程里，两个来自南京航空航天大学的大二学生给自己安排了一项学习任务：如何开发一个能够指挥机器人干活的 Agent。 在此之前，两人接触过模型训练，但…  `爱范儿`
-- [B站不受短剧影响？这波“赢麻了”是错觉](https://www.woshipm.com/share/6503514.html) — B站与红果的短剧之争，表面是内容形态的差异，实则是用户时间的零和博弈。当红果用AI漫剧攻入二次元腹地，B站却成了对方的免费广告位。本文从用户画像重叠、UP主倒戈、社区生态瓦解等角…  `人人都是产品经理`
-- [华为昇腾910B新突破！国产散热铜粉实现独家供应：性能提升20%](https://news.mydrivers.com/1/1169/1169977.htm) — 快科技12月1日消息， 国产AI芯片供应链又有新进展。有研粉材近日在投资者互动平台披露，公司新型散热铜粉目前为华为独家供应，每月出货量稳定，已经应用于昇腾910B芯片，其余产品仍…  `快科技`
-- [证通电子：目前未与华为公司就昇腾、欧拉业务领域开展合作](https://www.36kr.com/newsflashes/4093489856578307) — 36氪获悉，证通电子发布股票交易异常波动公告称，截至目前，公司未与华为公司就昇腾（Ascend）、欧拉（openEuler）业务领域开展合作。截至目前，公司主营业务为IDC数据中…  `36氪·快讯`
-- [把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了](https://www.qbitai.com/2026/12/514133.html) — 梗图、论文、CAD工程图全能重绘，还能拆开改  `量子位`
-- [自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry](https://www.qbitai.com/2026/12/514239.html) — 自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry
- <img alt="量子位的朋友们" src="http://www.qb…  `量子位·资讯`
-- [GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者](https://www.qbitai.com/2026/12/514127.html) — 12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划  `量子位`
-- [腾讯想对豆包，再来一次「偷袭珍珠港」](http://www.geekpark.net/news/374702) — 头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆…  `极客公园`
+- [消失两年的宅舞区一姐，开始被一群老B站用户怀念了](https://www.gamersky.com/news/202612/2258773.shtml)  `游民星空`
+- [DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性](https://www.oschina.net/news/503972) — DeepSeek 开源了一套能在华为昇腾上跑的生产级推理代码。关键不止是"能跑"，是它跑在真实业务流量上，而且给出了收入数字。 昨天晚间，DeepSeek 官方发布了开源公告，开…  `开源中国`
+- [昇腾950芯片被低估了：刻意做小、良率超美国人预期](https://news.mydrivers.com/1/1170/1170404.htm) — 快科技12月2日消息，这两天DeepSeek发布的昇腾950推理实际部署报告引发全网热议，对比NVIDIA的B200平台大约能做到37%的收入，这个结果相当意外。 在很多人的印象…  `快科技`
+- [国补后 5499 元起 + 12 期免息：华为 Pura X View 阔直板手机京东再开预售](https://www.ithome.com/1/036/017.htm) — 华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息：
+ <a href="https://…  `IT之家`
+- [海内外2800+作品角逐多元奖项，2026腾讯游戏创作大赛获奖结果揭晓](https://www.youxituoluo.com/535104.html)  `游戏陀螺`
+- [游戏资讯 11月版号发放：212款，网易《雾海之下》、B站《三国火凤燎原》过审](https://www.youxituoluo.com/535105.html)  `游戏陀螺`
+- [被华为统治的阔直板：安卓为什么迟了半年？](https://www.tmtpost.com/8225433.html) — （本文作者为 解码Decode，钛媒体经授权发布） 文 | 解码Decode 5999元起的华为Pura X View和999元起的酷派COOL X Wide，虽然中间隔着500…  `钛媒体`
+- [小米18到底有多香 魏思琪：好用死了 幸福](https://news.mydrivers.com/1/1170/1170415.htm) — 快科技12月2日消息， 小米中国区市场部总经理魏思琪已经提前上手年度旗舰小米18，她在与网友互动时直言：“好用死了，幸福。” 据悉，小米18将于本月正式发布，目前已在各大渠道开启…  `快科技`
 
 ## ▶ AI 应用开发竞赛
 
-- [华为昇腾910B新突破！国产散热铜粉实现独家供应：性能提升20%](https://news.mydrivers.com/1/1169/1169977.htm) — 快科技12月1日消息， 国产AI芯片供应链又有新进展。有研粉材近日在投资者互动平台披露，公司新型散热铜粉目前为华为独家供应，每月出货量稳定，已经应用于昇腾910B芯片，其余产品仍…  `快科技`
-- [证通电子：目前未与华为公司就昇腾、欧拉业务领域开展合作](https://www.36kr.com/newsflashes/4093489856578307) — 36氪获悉，证通电子发布股票交易异常波动公告称，截至目前，公司未与华为公司就昇腾（Ascend）、欧拉（openEuler）业务领域开展合作。截至目前，公司主营业务为IDC数据中…  `36氪·快讯`
-- [10 个 UI 按钮动效参数，复制 Prompt 就能用！](https://www.woshipm.com/ucd/6503171.html) — 按钮很小，但点下去有没有反馈，直接决定产品手感。文中整理了十种常见按钮动效：磁吸、弹性开关、跟手波纹、复选框、按压回弹、点赞、箭头推进、加载、成功确认、玻璃光泽，每种都给了参数、…  `人人都是产品经理`
-- [AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk](https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
-- [60万奖金、三大赛道、五款专属赛具！首届移远开发者大赛开启报名](https://www.oschina.net/news/503945) — 11 月 30 日，首届移远开发者大赛正式启动，面向全国高校学生、各行业开发者及技术爱好者开放报名。大赛围绕物联网、人工智能、具身智能三大技术方向，鼓励开发者结合实际应用需求，开…  `开源中国`
+- [Kimi 卖断货、元宝被削、OpenAI 撤了收银台：AI 变现卡在哪一层](https://www.woshipm.com/ai/6504182.html) — AI 商业化没有现成答案，广告、订阅、API、硬件四条路各有天花板。豆包与千问做站内闭环，元宝与 OpenAI 做导购跳转，分野不在 AI 能力，而在交易基础设施的禀赋。本文以豆…  `人人都是产品经理`
+- [DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性](https://www.oschina.net/news/503972) — DeepSeek 开源了一套能在华为昇腾上跑的生产级推理代码。关键不止是"能跑"，是它跑在真实业务流量上，而且给出了收入数字。 昨天晚间，DeepSeek 官方发布了开源公告，开…  `开源中国`
+- [第三方Claude模型哪家最划算？评测：Kiro、Devin、Factory](https://www.woshipm.com/ai/6504207.html) — 第三方平台转卖 Anthropic 算力，支付简单、封号风险低得多。把 Kiro、Factory、Devin 三家的套餐额度换算成 API 价值，分别是月费的 10 倍、10 倍…  `人人都是产品经理`
+- [昇腾950芯片被低估了：刻意做小、良率超美国人预期](https://news.mydrivers.com/1/1170/1170404.htm) — 快科技12月2日消息，这两天DeepSeek发布的昇腾950推理实际部署报告引发全网热议，对比NVIDIA的B200平台大约能做到37%的收入，这个结果相当意外。 在很多人的印象…  `快科技`
+- [Gemini 4 Neon 和 Step 5 是今年最大的黑马了](https://www.woshipm.com/ai/6504063.html) — Gemini 4 Neon 和阶跃 Step 5 一周内同时被开发者追捧，智能上限都不是最高，却在速度、成本、稳定性和首稿可用性上赢了。作者认为竞争正从追最高智力转向拼可交付能力…  `人人都是产品经理`
+- [做一款鸿蒙版笔记应用：flomo 如何从功能补齐走到抢先试水](https://www.woshipm.com/share/6504333.html) — 从被用户催更到成为迭代最快的版本，flomo 鸿蒙版完成了一次意外逆袭。六成基础代码由鸿蒙团队协作完成，AI 提效补齐功能后，团队开始把认知地图小组件、AI 浮窗对话等新实验率先…  `人人都是产品经理`
+- [产品拆解：我在飞猪点了一下 “AI 值机”，它自己把事办完了](https://www.woshipm.com/evaluating/6504234.html) — 在飞猪点了一下 AI 值机，座位就选好了，连到点提醒都顺手授权完了。拆开看，模型只做了理解需求和把结果说清楚两件事，查订单、锁座位全靠系统里写死的流程，钱主要花在意图判断上。 近…  `人人都是产品经理`
+- [AI标书工具：站在评审席上看到的 4 个高发风险](https://www.woshipm.com/share/6503791.html) — 技术标被废，八成不是方案不行，而是格式和响应点没对齐。从内蒙古流标案例到乌拉特中旗6家被否，评审专家第一眼扫的就是字体、行距、附表位置。本文拆解4个高发风险，并分析AI工具如何把…  `人人都是产品经理`
 
 ## ◉ AI 3D / 游戏开发
 
 - [《最终幻想7》新作过审！定档2027年4月8日发售](https://www.gamersky.com/news/202611/2251211.shtml)  `游民星空`
 - [NVIDIA显卡限制惨遭破解：8GB显存秒变80GB](https://www.3dmgame.com/news/202611/3959967.html)  `3DM 游戏网`
-- [Global Game Jam 2025 总结和分享](https://www.indienova.com/indie-game-development/summary-and-sharing-of-global-game-jam-2025)  `indienova`
-- [引擎 引擎：Visionaire Studio 冒险游戏引擎](https://www.indienova.com/indie-game-development/engine-visionaire-studio)  `indienova`
-- [《哈利波特》剧集首曝片段 但粉丝评价两极分化](https://www.3dmgame.com/news/202611/3960184.html)  `3DM 游戏网`
-- [一个女人毁了一切！网友痛批《GTA6》为何这么烂](https://www.3dmgame.com/news/202611/3960945.html)  `3DM 游戏网`
-- [首发8折！名画探索ADV《CaTHaRSiS》现已登陆Steam，漫步梵高莫奈名画世界！](https://www.gcores.com/articles/222948) — 首发8折！名画探索ADV《CaTHaRSiS》现已登陆Steam，漫步梵高莫奈名画世界！  `机核 GCORES`
-- [《Weiß Schwarz Online》Steam体验版限时上线，部分追加DLC参战作品首次公开](https://www.gcores.com/articles/222944) — 株式会社Bushiroad 宣布，旗下在线对战卡牌游戏《Weiß Schwarz Online》的Steam体验版现已限时开放下载。  `机核 GCORES`
+- [《怪物猎人：荒野》NS2版评测8分：重返掌机](https://www.gamersky.com/news/202612/2258787.shtml)  `游民星空`
+- [[活动] IndieAce GameJam 线下 48 小时极限游戏开发报名开启](https://www.indienova.com/indie-game-news/event-indieace-gamejam-48-hours-announced)  `indienova`
+- [在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节](https://www.solidot.org/story?sid=86055) — 在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Stea…  `Solidot`
+- [张一鸣，用豆包重启100亿收购的元宇宙？](https://www.woshipm.com/ai/6504350.html) — 不知道还有多少人记得元宇宙？ 五年前，它在科技圈的火爆程度，不亚于今天的AI。扎克伯格甚至把Facebook的公司名字改成了Meta，张一鸣也豪掷近100亿元收购了PICO。 几…  `人人都是产品经理`
+- [Steam取消了新品节 独立游戏平台顺势补位](https://news.mydrivers.com/1/1170/1170382.htm) — 快科技12月2日消息，前几天Steam突然宣布取消了明年2月的新品节，虽然公告中一个字都没有提生成式AI对游戏制作者的冲击，但明眼人都能看出来。 而且Steam那边审核的堆积也确…  `快科技`
+- [2017 Global Game Jam 北京站第二日：创意激荡与忙碌开发](https://www.indienova.com/indie-game-news/global-game-jam-beijing-second-day)  `indienova`
 
 ## ❖ AI 影游·互动影像
 
 - [红色文化创意设计专项](https://www.cdec.org.cn/articleDetail/2542)  `好创意数字艺术大赛`
-- [B站不受短剧影响？这波“赢麻了”是错觉](https://www.woshipm.com/share/6503514.html) — B站与红果的短剧之争，表面是内容形态的差异，实则是用户时间的零和博弈。当红果用AI漫剧攻入二次元腹地，B站却成了对方的免费广告位。本文从用户画像重叠、UP主倒戈、社区生态瓦解等角…  `人人都是产品经理`
 - [《蓝皮书》在第83届威尼斯国际电影节华语电影全球推广活动首发现场](https://art.pku.edu.cn/lbtp/1542d1932d5d420b802815d9bf52e2be.htm)  `北京大学艺术学院·动态`
+- [骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了](https://www.ifanr.com/1697383?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 1857 年，在英国曼彻斯特举办的艺术珍品博览会上，一幅名为《人生的两条道路》（The Two Ways of Life）的作品引起了不小的轰动。 《人生的两条道路》（The T…  `爱范儿`
 - [第2届数智音舞创新专项赛丨第20届好创意 03-25 2026](https://www.cdec.org.cn/articleDetail/2291)  `好创意数字艺术大赛`
-- [红果短剧女主称月收入比助理低 从近万跌至1500元](https://www.gamersky.com/news/202611/2256574.shtml)  `游民星空`
-- [国赛证书编号丨20届大赛-第2届数智音舞创新专项赛 12-01 2026](https://www.cdec.org.cn/articleDetail/2564)  `好创意数字艺术大赛`
+- [国赛证书编号丨20届大赛-重生纪元·恐龙AI创作专项赛 12-02 2026](https://www.cdec.org.cn/articleDetail/2565)  `好创意数字艺术大赛`
