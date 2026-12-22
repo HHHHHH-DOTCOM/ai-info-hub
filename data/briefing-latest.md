@@ -1,44 +1,45 @@
-# 每日情报晨报 · 2026-12-21
+# 每日情报晨报 · 2026-12-22
 
-> 共 414 条更新，覆盖 12 类关注点。生成于 2026/12/21 09:29:05
+> 共 532 条更新，覆盖 12 类关注点。生成于 2026/12/22 11:26:58
 
 ## ⏰ 即将截止
 
-- **1 天后截止** · [Arbiter Hacks V1](https://arbiter-hacks-v1.devpost.com) — Devpost 黑客松
-- **3 天后截止** · [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com) — Devpost 黑客松
-- **4 天后截止** · [Inceptrix 3.0](https://inceptrix-hackathon.devpost.com) — Devpost 黑客松
-- **5 天后截止** · [FRONTIER//26](https://frontier26.devpost.com) — Devpost 即将开始
-- **6 天后截止** · [Computational Science Challenge](https://computational-science.devpost.com) — Devpost 黑客松
-- **6 天后截止** · [BioDiscovery: Exploring the Science of Life](https://biodiscovery.devpost.com) — Devpost 黑客松
-- **6 天后截止** · [NeuroQuest - Exploring the Science of the Mind](https://neuro-quest.devpost.com) — Devpost 黑客松
-- **6 天后截止** · [Global FinTech Innovation Challenge 2026](https://global-fintech-2026.devpost.com) — Devpost 黑客松
-- **7 天后截止** · [GenHacks](https://genhacks-open.devpost.com) — Devpost 黑客松
-- **7 天后截止** · [AI for Humanity](https://ai-for-humanity.devpost.com) — Devpost 黑客松
+- **1 天后截止** · [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com) — Devpost 黑客松
+- **3 天后截止** · [Inceptrix 3.0](https://inceptrix-hackathon.devpost.com) — Devpost 黑客松
+- **4 天后截止** · [FRONTIER//26](https://frontier26.devpost.com) — Devpost 即将开始
+- **4 天后截止** · [Computational Science Challenge](https://computational-science.devpost.com) — Devpost 黑客松
+- **5 天后截止** · [BioDiscovery: Exploring the Science of Life](https://biodiscovery.devpost.com) — Devpost 黑客松
+- **5 天后截止** · [NeuroQuest - Exploring the Science of the Mind](https://neuro-quest.devpost.com) — Devpost 黑客松
+- **5 天后截止** · [Global FinTech Innovation Challenge 2026](https://global-fintech-2026.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [GenHacks](https://genhacks-open.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [AI for Humanity](https://ai-for-humanity.devpost.com) — Devpost 黑客松
+- **6 天后截止** · [GenomeX: Decoding the Blueprint of Life](https://genomex.devpost.com) — Devpost 黑客松
 
 ## ✦ AIGC 前沿
 
 - [炸场！GPT-6.3 Astra仅用12小时打造《赛博朋克》风格游戏](https://www.3dmgame.com/news/202612/3963121.html)  `3DM 游戏网`
+- [AWS Partnerships re:Imagined - Agents and Automations Hackathon](https://awspartnerautomation.devpost.com) — 地点：Online · 赛期：Nov 18, 2026 - Jan 20, 2027 · 奖金：$ 40,000 · 报名：21 人 · 主题：Machine Learning/…  `Devpost 黑客松`
 - [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com) — 地点：Online · 赛期：Nov 11, 2026 - Jan 11, 2027 · 奖金：$ 10,000 · 报名：103 人 · 主题：Machine Learning…  `Devpost 黑客松`
-- [早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼](https://www.ifanr.com/1702764?amp%3Butm_medium=rss&amp%3Butm_campaign=) — OpenAI 宣称证出千禧年难题 BSD 猜想 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 Anthropic 限制 AI 研究引发争议，马斯克、英伟达相继发声 Op…  `爱范儿`
-- [A社对外限速对内放行，下一代Opus不许外人用于大模型预训练](https://www.qbitai.com/2026/12/518018.html) — A社禁止外人用Claude研究预训练，自家模型却不受限  `量子位`
-- [乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车](https://www.qbitai.com/2026/12/518072.html) — 俄罗斯方块专治顶级AI  `量子位`
-- [a16z 年终复盘消费级 AI：真正跑出加速的，还是模型本身](https://www.woshipm.com/ai/6513276.html) — PNC银行截至11月底的美国家庭消费数据叠加a16z、DoorDash等追踪显示，线上真正跑出二次加速的还是聊天与写代码模型本身，渗透率仅6.1%；线下旧金山金融区午餐和实体玩具…  `人人都是产品经理`
-- [机器人智能很快变便宜，最后赚钱的是大模型还是做部署的公司？](https://www.woshipm.com/embodied/6513228.html) — OpenAI的GPT-6.3 Astra零样本机器人基准拿到96分，Physical Intelligence的π1把连续干活上限从39秒拉到近7分钟。Primary VC判断，…  `人人都是产品经理`
-- [套利窗口关上之后，国产大模型落后了吗？](https://www.woshipm.com/ai/6513279.html) — 过去三个月国产大模型发版依旧密集，但一线研究者都清楚能力爬坡明显放缓。年初抢卡潮兑现的是蒸馏与套利周期的最后红利，数据闸门收紧后，算力、数据、RL与组织管理四道硬门槛谁也绕不开，…  `人人都是产品经理`
+- [GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方](https://www.qbitai.com/2026/12/518337.html) — 一场实操、六场分享，全景透视大模型高性能推理  `量子位`
+- [70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么](https://www.tmtpost.com/8248787.html) — 作者 | 硅谷Tech news，编辑 | 彐心 OpenAI 的一名工程师输入88条消息、2130个词，让约70个 GPT-Ada 智能体并行工作两天，按禁用一切外部依赖的要求…  `钛媒体`
+- [OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。](https://www.woshipm.com/ai/6514446.html) — GPT-6.3 Astra 发布十来天，OpenAI 亮出 GPT-Ada。属于 OpenAI Voyager 计划，首批只向 AMD、Shopify 等少数机构开放，不向 Ch…  `人人都是产品经理`
+- [AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大](https://www.ifanr.com/1703472?amp%3Butm_medium=rss&amp%3Butm_campaign=) — 19 世纪，英国数学家阿达·洛夫莱斯（Ada Lovelace）曾经提出一个在当时颇具想象力的观点，为数学运算而设计的机器，有朝一日或许也能谱写音乐。 将近两个世纪后，OpenA…  `爱范儿`
+- [早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队](https://www.ifanr.com/1703418?amp%3Butm_medium=rss&amp%3Butm_campaign=) — OpenAI 发布内部前沿模型 GPT-Ada，能从零设计芯片、两天写完一个 JS 引擎 Claude Opus 5.6 与 Sonnet 5.6 发布，增加 3D 建模能力 A…  `爱范儿`
 
 ## ⚙ AIGC 技巧与做法
 
-- [e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?amp%3Butm_medium=article) — 点击查看原文>  `InfoQ 中文`
-- [🔥Jync v2.7.6 · 金仓流式、事件前镜像与 ETL 工作流增强](https://www.oschina.net/news/504410) — 本版概要 本版默认启用金仓 syslogical_output 流式复制，新增消息队列事件前镜像、项目级目标标识符大小写与 ETL 工作流节点/调度能力，并加固多引擎 CDC 与…  `开源中国`
-- [8 个鸿蒙小工具，累计用户数超 9 万，我为什么决定全部开源？](https://www.woshipm.com/share/6513296.html) — 坚果派上架的8个鸿蒙小工具累计用户数91,444，其中5个连续352天有人使用，大写金额转换30天内被打开1921次。作者把这8个项目全部开源，并把每个开源地址整理出来，给刚学鸿…  `人人都是产品经理`
-- [内置10大碑刻模板，WorkBuddy刻绘自动排版Skill来了](https://www.woshipm.com/ai/6513285.html) — 刻碑行业也要排版，功德碑、捐款芳名榜上密密麻麻的人名金额，靠手工排极费工夫。作者用Typst改造出WorkBuddy刻绘自动排版Skill，内置10大碑刻模板，一条命令装好后把W…  `人人都是产品经理`
-- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) — - Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026:…  `Hacker News`
-- [Personal Agent 评测体系建设指南：从“能响应”到“可托付”](https://www.woshipm.com/ai/6513604.html) — Personal Agent 的评测远不止看回答像不像对的。当智能体连接邮箱、日历甚至支付工具，在后台持续为你推进任务时，评测对象已变成模型、记忆、工具与授权边界的复杂耦合系统。…  `人人都是产品经理`
-- [槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？](https://daily.zhihu.com/story/9794789) — <h2 c…  `知乎日报`
-- [有哪些源自中国的农作物在海外大面积种植并改变当地饮食？](https://daily.zhihu.com/story/9794828) — <h2 c…  `知乎日报`
+- [AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了](https://www.qbitai.com/2026/12/518294.html) — 五款Agent中仅一款通过率超50%  `量子位`
+- [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026) — Here are 70 of Google's…  `Google AI Blog`
+- [打开文件夹即触发零点击攻击！Cursor与谷歌Antigravity等AI编程工具曝漏洞](https://news.mydrivers.com/1/1175/1175117.htm) — 快科技12月22日消息，据安全机构Pluto Security日前发布的研究报告，Cursor、谷歌Antigravity IDE、Positron等多款主流AI编程工具存在零点…  `快科技`
+- [使用 AtomCode + harmony-ops + deveco-cli：一站式鸿蒙应用上架指南](https://www.woshipm.com/share/6514457.html) — 从跑通环境到上架华为应用市场，作者把鸿蒙应用上架拆成人工与 AI 的分工：AtomCode 搭配 harmony-ops、deveco-cli 两个命令行工具，覆盖证书、编译、提…  `人人都是产品经理`
+- [人生轨迹动态长图 Skill 升级了， v2.0 开源！更炫了](https://www.woshipm.com/ai/6514455.html) — 给人物经历画一条人生轨迹地铁线，是这套 Skill 的拿手戏。升级到 v2.0 后，它把黄仁勋的复职、巴菲特的滚雪球画进长图，还用紫色并行线讲完芒格与巴菲特 64 年的同行；文章…  `人人都是产品经理`
+- [GFlow v1.5.0 发布：Go生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台](https://www.oschina.net/news/504417) — AI 先审 · 人再签 · 签完自动办 —— 轻量级、极易扩展、国产数据库开箱即用的新一代中国式审批工作流平台 一、平台概览 GFlow 极风工作流平台，底座 GFlow Eng…  `开源中国`
+- [cc4g v0.4.0 发布，Web图形化AI工作台](https://www.oschina.net/news/504440) — cc4g v0.4.0 更新说明 cc4g是一个图形化工作台，本身不提供AI模型服务——AI能力来自Claude Code / Codex / OpenCode 这些AI编程引擎…  `开源中国`
+- [Seedance 2.6首发LibTV，视频模型开始卷“智商”与影帝级演技](https://www.woshipm.com/ai/6512987.html) — 当Coding Video来势汹汹，视频模型靠什么守住护城河？Seedance 2.6的答案很明确：不拼参数拼演技，不卷时长卷智商。从克制文戏到双人对手戏，从提示词理解到镜头调度…  `人人都是产品经理`
 
 ## ⚡ 全球 AI 黑客松
 
+- [AWS Partnerships re:Imagined - Agents and Automations Hackathon](https://awspartnerautomation.devpost.com) — 地点：Online · 赛期：Nov 18, 2026 - Jan 20, 2027 · 奖金：$ 40,000 · 报名：21 人 · 主题：Machine Learning/…  `Devpost 黑客松`
 - [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com) — 地点：Online · 赛期：Nov 17, 2026 - Jan 12, 2027 · 奖金：$ 25,000 · 报名：69 人 · 主题：Databases / Gamin…  `Devpost 黑客松`
 - [Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com) — 地点：Online · 赛期：Dec 14, 2026 - Jan 17, 2027 · 奖金：$ 0 · 报名：147 人 · 主题：Open Ended · 主办：Synta…  `Devpost 即将开始`
 - [Cosmo Hacks 2026](https://cosmohacks.devpost.com) — 地点：Online · 赛期：Dec 18 - 21, 2026 · 奖金：$ 196,955 · 报名：394 人 · 主题：Beginner Friendly / Open …  `Devpost 即将开始`
@@ -46,17 +47,20 @@
 - [Syntax Summit](https://syntax-summit.devpost.com) — 地点：Online · 赛期：Jul 18, 2026 - Jan 14, 2027 · 奖金：$ 0 · 报名：356 人 · 主题：DevOps / Machine Lear…  `Devpost 黑客松`
 - [CodeTheCure Winter Hackathon: Advancing the Future of Oncology](https://codethecure-winter-hackathon.devpost.com) — 地点：Online · 赛期：Dec 19, 2026 - Jan 06, 2027 · 奖金：$ 0 · 报名：141 人 · 主题：Education / Health / …  `Devpost 黑客松`
 - [305 CodeFest Edition December 2026 — 305Hackathons.vercel.app](https://305codefestdec2026.devpost.com) — 地点：Online · 赛期：Dec 01 - 31, 2026 · 奖金：$ 0 · 报名：109 人 · 主题：Beginner Friendly / Cybersecuri…  `Devpost 黑客松`
-- [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com) — 地点：Online · 赛期：Aug 23, 2026 - Jan 02, 2027 · 奖金：$ 0 · 报名：222 人 · 主题：Music/Art / Beginner …  `Devpost 黑客松`
+
+## ✂ 剪辑技巧
+
+- [尔滨再添打卡点！小米澎程首次入驻哈尔滨冰雪大世界](https://news.mydrivers.com/1/1175/1175078.htm) — 快科技12月22日消息，小米创办人雷军发布视频，宣布小米澎程正式入驻哈尔滨冰雪大世界，为游客带来巨型冰雕、汽车造型暖屋以及多个特色拍照打卡点。 这是小米澎程首次入驻哈尔滨冰雪大世…  `快科技`
+- [视频拍摄剪辑](https://www.shixiseng.com/intern/inn_lbo1cj6yfsbw)  `实习僧·剪辑实习`
+
+## ◈ 实习机会
+
+- [后台产品实习生](https://www.shixiseng.com/intern/inn_tv9nyszfjzyy)  `实习僧·产品实习`
+- [小红书影视创作者运营实习生](https://www.shixiseng.com/intern/inn_559andkzzmsy)  `实习僧·影视实习`
 
 ## ⛨ 考公·考编·央国企
 
-- [【抗震救灾 央企联播】中国安能风雪中交出“暖心房” [12-21]](http://www.sasac.gov.cn/n2588025/n2588124/c36373004/content.html)  `国务院国资委`
-- [【迎峰度冬 能源保供】中国大唐多措并举筑牢迎峰度冬保供防线 [12-21]](http://www.sasac.gov.cn/n2588025/n2588124/c36369259/content.html)  `国务院国资委`
-- [渝万高铁启动试运行 石沱长江大桥创四项“世界第一” [12-21]](http://www.sasac.gov.cn/n2588025/n2588124/c36369405/content.html)  `国务院国资委`
-- [传统港口如何焕新？江苏港口“三变”给出答案 [12-21]](http://www.sasac.gov.cn/n2588025/n2588129/c36373128/content.html)  `国务院国资委`
-- [向海逐绿 广东能源集团以能源担当赋能绿色发展 [12-21]](http://www.sasac.gov.cn/n2588025/n2588129/c36373107/content.html)  `国务院国资委`
-- [大庆油田三次采油累计产出3.4亿吨原油 [12-21]](http://www.sasac.gov.cn/n2588025/n2588124/c36372901/content.html)  `国务院国资委`
-- [云南能源集团怒江大密扣95MW光伏项目顺利并网投产 [12-21]](http://www.sasac.gov.cn/n2588025/n2588129/c36373057/content.html)  `国务院国资委`
+- [科技日报：浓度20%，国产首款上市！可居家输注](http://www.sasac.gov.cn/n2588025/n2588139/c36391788/content.html)  `国资委·央企动态`
 
 ## 🎓 戏影考研·985
 
@@ -71,24 +75,19 @@
 
 ## ◆ 大厂活动·比赛
 
-- [华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！](https://www.qbitai.com/2026/12/518186.html) — 从算得更少转向硬件代价最小  `量子位`
-- [AI短剧，吃不了IP这碗“饭”](https://www.woshipm.com/ai/6513238.html) — 《中国微短剧发展报告（2026）》显示，2026年免费微短剧市场规模约573亿元，但98.7%的新剧半年内回不了本，约95%制作方仍在亏损。万播收益跌到几毛钱后，从业者把目光转向…  `人人都是产品经理`
+- [GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方](https://www.qbitai.com/2026/12/518337.html) — 一场实操、六场分享，全景透视大模型高性能推理  `量子位`
+- [雷军赶上AI大模型的末班车](https://www.woshipm.com/ai/6514356.html) — 雷军亲自下场为MiMo独立融资铺路，罗福莉团队一边晒出每小时3万美元的训练账单，一边借小米12亿台AIoT设备构筑落地场景。从智能家居到电讯运营商合作，MiMo正试图用硬件生态讲…  `人人都是产品经理`
+- [华为最强大阔折蓄势待发！Pura X Max 2开启测试：麒麟9050系列+京东方屏](https://news.mydrivers.com/1/1175/1175124.htm) — 快科技12月22日消息， 博主数码闲聊站爆料，华为Pura X Max 2已进入测试阶段，暂定于2027年第二季度登场，定位全能大阔折。 该机工程机配备7.7英寸内屏和5.4英寸…  `快科技`
+- [尔滨再添打卡点！小米澎程首次入驻哈尔滨冰雪大世界](https://news.mydrivers.com/1/1175/1175078.htm) — 快科技12月22日消息，小米创办人雷军发布视频，宣布小米澎程正式入驻哈尔滨冰雪大世界，为游客带来巨型冰雕、汽车造型暖屋以及多个特色拍照打卡点。 这是小米澎程首次入驻哈尔滨冰雪大世…  `快科技`
+- [零依赖心跳监控工具 PulseWatch 更新：上线免登录飞书/钉钉/企微 Webhook 加签调试与 10 秒心跳沙盒](https://www.oschina.net/news/504421) — 轻量级零依赖 Python 定时任务心跳监控工具 PulseWatch 近期完成重要功能迭代，重点面向国内后端与运维开发者上线两项免登录即用的在线排查工具，整套服务在 2C2G …  `开源中国`
 - [商场里的新能源车快只剩华为和小米了：车企转向经销商与下沉市场](https://news.mydrivers.com/1/1174/1174773.htm) — 快科技12月21日消息，新能源汽车与核心商圈的 "蜜月期" 正在退潮。 中国汽车流通协会专家委员李颜伟发布的渠道调研显示，在覆盖的87个汽车品牌中，按门店实际进出计算，今年第三季…  `快科技`
-- [网易《无限大》App Store 预上架页面曝光：提供高级通行证、月度特权等内购选项](https://www.ithome.com/1/044/843.htm) — IT之家 12 月 21 日消息，综合外媒 Push Square 报道，网易《无限大》现已更新 App Store 预上架页面，展示了游戏中部分内购项目的价格。
- <img…  `IT之家`
-- [REDMI Note 18全系出厂搭载小米澎湃OS 4：启动快、卡顿少、效率高](https://news.mydrivers.com/1/1174/1174767.htm) — 快科技12月21日消息，REDMI红米手机今日宣布，REDMI Note 18系列全系出厂搭载小米澎湃OS 4，新机在应用启动速度、系统流畅度和运行效率等方面迎来升级。 根据官方…  `快科技`
-- [充电宝越来越难卖了！国内11月线上销量大跌31.7%：小米逆势登顶](https://news.mydrivers.com/1/1174/1174750.htm) — 快科技12月21日消息，洛图科技（RUNTO）最新发布的数据显示，2026年11月中国移动电源线上主流市场零售量为278.7万台，同比下降31.7%，环比下降6.8%；零售额为4…  `快科技`
-- [钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等](https://www.ithome.com/1/044/874.htm) — IT之家 12 月 21 日消息，今年 10 月 16 日、12 月 16 日，水簇分子（杭州）智能有限公司和水簇分子（浙江）智能有限公司相继在杭州余杭区成立。
- 该系列公司注册…  `IT之家`
-- [网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”](https://www.ithome.com/1/044/873.htm) — IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问…  `IT之家`
+- [免费听歌30天、黑胶VIP免费升SVIP！网易云音乐鸿蒙版年终福利上线](https://news.mydrivers.com/1/1175/1175118.htm) — 对喜欢听歌的用户来说，免费畅听会员歌曲、解锁更高级别的会员权益，无疑是最实在的福利。 12月18日，“谢谢你一直的热爱——网易云音乐鸿蒙专属年终福利季”活动正式上线，面向全体鸿蒙…  `快科技`
+- [想入美国籍的注意了：5年内微信、抖音等社交账号都要申报！](https://news.mydrivers.com/1/1175/1175101.htm) — 快科技12月22日消息，美国公民及移民服务局（USCIS）当地时间2026年12月17日在官网更新N-400入籍申请表说明，明确2027年1月19日起只接受版本日期为01/30/…  `快科技`
 
 ## ▶ AI 应用开发竞赛
 
-- [华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！](https://www.qbitai.com/2026/12/518186.html) — 从算得更少转向硬件代价最小  `量子位`
-- [AI越强，我越不想鸡娃了](https://www.woshipm.com/ai/6513289.html) — 一个技术人用GPT-6.3 Astra做完编码、测试、手写识别与视频，只花了一个下午；他由此重新安排自己与孩子未来的学习路径。技术人的三条活法和一个父亲的一点私心，写给同样在问饭…  `人人都是产品经理`
-- [三个孩子的心理学家妈妈，靠教父母如何带孩子，做出了年收入2亿多元的公司](https://www.woshipm.com/chuangye/6513230.html) — 三个孩子的心理学家妈妈Becky Kennedy，2020年从Instagram分享育儿经验起步，如今创办的Good Inside年收入3400万美元、付费用户超10万。作者拆解…  `人人都是产品经理`
-- [XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）](https://www.oschina.net/news/504409) — Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他…  `开源中国`
-- [AI 加速十倍！a16z 发布 2027 年 25 个预测](https://www.woshipm.com/ai/6513282.html) — GPT-6.3 Astra能看懂视频、听懂声音、连续工作24小时，冯骥用惨绝人寰形容其进展，Jack Clark说2027年体感会是今年的10倍。a16z在年度报告里给出25条2…  `人人都是产品经理`
+- [GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方](https://www.qbitai.com/2026/12/518337.html) — 一场实操、六场分享，全景透视大模型高性能推理  `量子位`
+- [OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。](https://www.woshipm.com/ai/6514446.html) — GPT-6.3 Astra 发布十来天，OpenAI 亮出 GPT-Ada。属于 OpenAI Voyager 计划，首批只向 AMD、Shopify 等少数机构开放，不向 Ch…  `人人都是产品经理`
 
 ## ◉ AI 3D / 游戏开发
 
@@ -98,10 +97,9 @@
 - [NVIDIA显卡限制惨遭破解：8GB显存秒变80GB](https://www.3dmgame.com/news/202611/3959967.html)  `3DM 游戏网`
 - [《漫威钢铁侠》发布会定档！2027年1月20日](https://www.gamersky.com/news/202612/2259835.shtml)  `游民星空`
 - [《丝袜模拟器》上架Steam 各种丝袜随便扯](https://www.3dmgame.com/news/202612/3962829.html)  `3DM 游戏网`
-- [Unity 平台游戏角色控制器教程：Ep.10.3 Part.7 带参数的事件频道](https://www.indienova.com/indie-game-development/ryan-unity-platformer-controller-tutorials-10-3-7)  `indienova`
-- [资讯 本周 Steam 值得关注的游戏 12.14 - 12.20（四）](https://www.indienova.com/indie-game-news/guide-2026-1214-1220-part-4)  `indienova`
+- [ChatGPT 20分钟仿制5年心血！独立游戏开发者怒了](https://www.gamersky.com/news/202612/2275716.shtml)  `游民星空`
+- [Lee 哥 Unity 学习：游戏做完才能上架 Steam？不存在的！](https://www.indienova.com/indie-game-development/9-things-to-know-before-launching-a-game-on-steam-in-5-min)  `indienova`
 
 ## ❖ AI 影游·互动影像
 
 - [红色文化创意设计专项](https://www.cdec.org.cn/articleDetail/2542)  `好创意数字艺术大赛`
-- [AI短剧，吃不了IP这碗“饭”](https://www.woshipm.com/ai/6513238.html) — 《中国微短剧发展报告（2026）》显示，2026年免费微短剧市场规模约573亿元，但98.7%的新剧半年内回不了本，约95%制作方仍在亏损。万播收益跌到几毛钱后，从业者把目光转向…  `人人都是产品经理`
