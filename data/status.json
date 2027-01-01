@@ -4,600 +4,598 @@
    "name": "量子位",
    "count": 10,
    "total": 10,
-   "ms": 1377,
+   "ms": 1265,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "qbitai-news": {
    "name": "量子位·资讯",
-   "error": "This operation was aborted",
-   "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "count": 10,
+   "total": 10,
+   "ms": 2659,
+   "ok": true,
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "jiqizhixin": {
    "name": "机器之心",
    "count": 0,
    "total": 0,
-   "ms": 1671,
+   "ms": 1575,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "ithome": {
    "name": "IT之家",
    "count": 60,
    "total": 60,
-   "ms": 896,
+   "ms": 1008,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "infoq": {
    "name": "InfoQ 中文",
    "count": 20,
    "total": 20,
-   "ms": 1578,
+   "ms": 1397,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "sspai": {
    "name": "少数派",
    "count": 10,
    "total": 10,
-   "ms": 1802,
+   "ms": 1806,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "woshipm": {
    "name": "人人都是产品经理",
    "count": 15,
    "total": 15,
-   "ms": 2517,
+   "ms": 2476,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "geekpark": {
    "name": "极客公园",
-   "count": 29,
-   "total": 29,
-   "ms": 5236,
+   "count": 30,
+   "total": 30,
+   "ms": 25917,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "tmtpost": {
    "name": "钛媒体",
-   "count": 18,
-   "total": 18,
-   "ms": 1963,
+   "count": 0,
+   "total": 0,
+   "ms": 882,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "ifanr": {
    "name": "爱范儿",
    "count": 20,
    "total": 20,
-   "ms": 1115,
+   "ms": 1015,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "oschina": {
    "name": "开源中国",
    "count": 50,
    "total": 50,
-   "ms": 2417,
+   "ms": 2106,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "36kr-flash": {
    "name": "36氪·快讯",
-   "count": 20,
-   "total": 20,
-   "ms": 856,
-   "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "error": "This operation was aborted",
+   "ok": false,
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "zhihu-daily": {
    "name": "知乎日报",
-   "count": 4,
-   "total": 4,
-   "ms": 739,
-   "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "error": "This operation was aborted",
+   "ok": false,
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "github-trending": {
    "name": "GitHub Trending",
-   "error": "This operation was aborted",
-   "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "count": 11,
+   "total": 11,
+   "ms": 126,
+   "ok": true,
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "solidot": {
    "name": "Solidot",
    "count": 20,
    "total": 20,
-   "ms": 1157,
+   "ms": 5008,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "mydrivers": {
    "name": "快科技",
    "count": 60,
    "total": 60,
-   "ms": 1104,
+   "ms": 985,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "dgtle": {
    "name": "数字尾巴",
    "count": 40,
    "total": 40,
-   "ms": 1670,
+   "ms": 1593,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "openai": {
    "name": "OpenAI News",
    "count": 60,
    "total": 60,
-   "ms": 120,
+   "ms": 104,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "googleai": {
    "name": "Google AI Blog",
    "count": 20,
    "total": 20,
-   "ms": 262,
+   "ms": 229,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "techcrunch-ai": {
    "name": "TechCrunch AI",
    "count": 20,
    "total": 20,
-   "ms": 47,
+   "ms": 43,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "venturebeat-ai": {
    "name": "VentureBeat AI",
    "count": 7,
    "total": 7,
-   "ms": 163,
+   "ms": 292,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "verge-ai": {
    "name": "The Verge AI",
    "count": 10,
    "total": 10,
-   "ms": 71,
+   "ms": 128,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "mittr-ai": {
    "name": "MIT Tech Review AI",
    "count": 10,
    "total": 10,
-   "ms": 74,
+   "ms": 208,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "hn": {
    "name": "Hacker News",
-   "count": 18,
-   "total": 18,
-   "ms": 999,
+   "count": 19,
+   "total": 19,
+   "ms": 1447,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "xinpianchang": {
    "name": "新片场",
    "count": 0,
    "total": 0,
-   "ms": 957,
+   "ms": 1147,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "xinpianchang-aigc": {
    "name": "新片场·AIGC",
    "count": 0,
    "total": 0,
-   "ms": 921,
+   "ms": 1180,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "devpost-1": {
    "name": "Devpost 黑客松",
    "count": 9,
    "total": 9,
-   "ms": 439,
+   "ms": 244,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "devpost-2": {
    "name": "Devpost 黑客松",
    "count": 9,
    "total": 9,
-   "ms": 162,
+   "ms": 177,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "devpost-3": {
    "name": "Devpost 黑客松",
    "count": 9,
    "total": 9,
-   "ms": 162,
+   "ms": 173,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "devpost-4": {
    "name": "Devpost 黑客松",
-   "count": 7,
-   "total": 7,
-   "ms": 207,
+   "count": 5,
+   "total": 5,
+   "ms": 255,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "devpost-upcoming": {
    "name": "Devpost 即将开始",
    "count": 9,
    "total": 9,
-   "ms": 287,
+   "ms": 183,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "datafountain": {
    "name": "DataFountain",
    "error": "fetch failed",
    "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "cpipc": {
    "name": "中国研究生创新实践系列大赛",
    "count": 8,
    "total": 8,
-   "ms": 1656,
+   "ms": 1286,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "jsjds": {
    "name": "中国大学生计算机设计大赛",
    "count": 19,
    "total": 19,
-   "ms": 2266,
+   "ms": 1852,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "52jingsai": {
    "name": "我爱竞赛网",
    "count": 0,
    "total": 0,
-   "ms": 2503,
+   "ms": 2471,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "52jingsai-sheji": {
    "name": "我爱竞赛网·设计影像",
    "count": 0,
    "total": 0,
-   "ms": 2318,
+   "ms": 1990,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "cdec": {
    "name": "好创意数字艺术大赛",
    "count": 17,
    "total": 17,
-   "ms": 2331,
+   "ms": 2889,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "sasac": {
    "name": "国务院国资委",
    "count": 20,
    "total": 20,
-   "ms": 4748,
+   "ms": 1316,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "sasac-gzdt": {
    "name": "国资委·央企动态",
    "count": 30,
    "total": 30,
-   "ms": 4496,
+   "ms": 664,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "gcores": {
    "name": "机核 GCORES",
-   "count": 30,
-   "total": 30,
-   "ms": 5132,
+   "count": 29,
+   "total": 29,
+   "ms": 1497,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "gcores-radios": {
    "name": "机核·电台",
    "count": 20,
    "total": 20,
-   "ms": 4515,
+   "ms": 933,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "indienova": {
    "name": "indienova",
-   "count": 48,
-   "total": 48,
-   "ms": 4732,
+   "count": 50,
+   "total": 50,
+   "ms": 1458,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "indienova-dev": {
    "name": "indienova·开发",
    "count": 0,
    "total": 0,
-   "ms": 1767,
+   "ms": 797,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "gamersky": {
    "name": "游民星空",
    "count": 60,
    "total": 60,
-   "ms": 944,
+   "ms": 945,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "3dm": {
    "name": "3DM 游戏网",
-   "count": 31,
-   "total": 31,
-   "ms": 1330,
+   "count": 29,
+   "total": 29,
+   "ms": 1447,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "youxituoluo": {
    "name": "游戏陀螺",
    "count": 28,
    "total": 28,
-   "ms": 1327,
+   "ms": 1233,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "cdpf-news": {
    "name": "中国残联·要闻",
    "count": 0,
    "total": 0,
-   "ms": 2360,
+   "ms": 1853,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "cdpf-local": {
    "name": "中国残联·地方动态",
    "count": 0,
    "total": 0,
-   "ms": 1337,
+   "ms": 1169,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "cdpf-notice": {
    "name": "中国残联·通知公告",
    "count": 0,
    "total": 0,
-   "ms": 1107,
+   "ms": 615,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "cdpf-ywpd": {
    "name": "中国残联·业务动态",
    "count": 0,
    "total": 0,
-   "ms": 895,
+   "ms": 616,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shiyebian": {
    "name": "事业单位招聘网",
    "count": 60,
    "total": 60,
-   "ms": 1710,
+   "ms": 394,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-ai": {
    "name": "实习僧·AI 实习",
    "count": 9,
    "total": 9,
-   "ms": 2174,
+   "ms": 3517,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-jianji": {
    "name": "实习僧·剪辑实习",
    "count": 16,
    "total": 16,
-   "ms": 2572,
+   "ms": 3246,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-youxia": {
    "name": "实习僧·游戏实习",
    "count": 19,
    "total": 19,
-   "ms": 2298,
+   "ms": 3478,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-sheji": {
    "name": "实习僧·设计实习",
-   "count": 11,
-   "total": 11,
-   "ms": 2526,
+   "count": 10,
+   "total": 10,
+   "ms": 3238,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-yunying": {
    "name": "实习僧·运营实习",
    "count": 17,
    "total": 17,
-   "ms": 2174,
+   "ms": 2081,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-chanpin": {
    "name": "实习僧·产品实习",
    "count": 20,
    "total": 20,
-   "ms": 2228,
+   "ms": 1341,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-suanfa": {
    "name": "实习僧·算法实习",
    "count": 20,
    "total": 20,
-   "ms": 920,
+   "ms": 1805,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "shixiseng-yingshi": {
    "name": "实习僧·影视实习",
-   "count": 19,
-   "total": 19,
-   "ms": 1269,
+   "count": 18,
+   "total": 18,
+   "ms": 1781,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "yz-kyzx": {
    "name": "研招网·考研资讯",
    "count": 3,
    "total": 3,
-   "ms": 1518,
+   "ms": 1142,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "yz-kydt": {
    "name": "研招网·考研动态",
    "count": 50,
    "total": 50,
-   "ms": 1445,
+   "ms": 812,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "yz-fstj": {
    "name": "研招网·复试调剂",
    "count": 60,
    "total": 60,
-   "ms": 1689,
+   "ms": 1060,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "yz-tjxx": {
    "name": "研招网·调剂信息",
    "count": 50,
    "total": 50,
-   "ms": 1507,
+   "ms": 901,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "yz-jybzc": {
    "name": "研招网·教育部政策",
    "count": 60,
    "total": 60,
-   "ms": 1277,
+   "ms": 383,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "pku-art": {
    "name": "北京大学艺术学院",
    "count": 20,
    "total": 20,
-   "ms": 1625,
+   "ms": 1546,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "pku-art-news": {
    "name": "北京大学艺术学院·动态",
    "count": 32,
    "total": 32,
-   "ms": 1784,
+   "ms": 1366,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "nju-art": {
    "name": "南京大学艺术学院",
    "count": 12,
    "total": 12,
-   "ms": 2363,
+   "ms": 2314,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "whu-art": {
    "name": "武汉大学艺术学院",
-   "error": "fetch failed",
-   "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "count": 17,
+   "total": 17,
+   "ms": 2545,
+   "ok": true,
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "xmu-film": {
    "name": "厦门大学电影学院",
-   "error": "fetch failed",
-   "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "count": 52,
+   "total": 52,
+   "ms": 1941,
+   "ok": true,
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "ecnu-comm": {
    "name": "华东师大传播学院",
    "error": "fetch failed",
    "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "seu-art": {
    "name": "东南大学艺术学院",
    "count": 37,
    "total": 37,
-   "ms": 2976,
+   "ms": 2987,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "nankai-wxy": {
    "name": "南开大学文学院",
    "count": 37,
    "total": 37,
-   "ms": 3504,
+   "ms": 2102,
    "ok": true,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "csu-art": {
    "name": "中南大学建筑与艺术学院",
    "error": "fetch failed",
    "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "hnu-design": {
    "name": "湖南大学设计艺术学院",
    "error": "fetch failed",
    "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "sdu-art": {
    "name": "山东大学艺术学院",
-   "error": "fetch failed",
-   "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "count": 28,
+   "total": 28,
+   "ms": 1083,
+   "ok": true,
+   "at": "2027-01-01T03:01:09.341Z"
   },
   "tongji-sal": {
    "name": "同济大学人文学院",
    "error": "fetch failed",
    "ok": false,
-   "at": "2026-12-31T02:55:51.032Z"
+   "at": "2027-01-01T03:01:09.341Z"
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T17:42:58.376Z",
-   "sources": 76,
-   "fetched": 1633,
-   "added": 502,
-   "total": 18722,
-   "ms": 36943
-  },
   {
    "at": "2026-12-03T21:41:38.283Z",
    "sources": 76,
@@ -829,14 +827,22 @@
    "added": 414,
    "total": 30170,
    "ms": 43705
+  },
+  {
+   "at": "2027-01-01T03:00:26.898Z",
+   "sources": 76,
+   "fetched": 1500,
+   "added": 361,
+   "total": 30531,
+   "ms": 42945
   }
  ],
  "lastRun": {
-  "at": "2026-12-31T02:55:07.932Z",
+  "at": "2027-01-01T03:00:26.898Z",
   "sources": 76,
-  "fetched": 1427,
-  "added": 414,
-  "total": 30170,
-  "ms": 43705
+  "fetched": 1500,
+  "added": 361,
+  "total": 30531,
+  "ms": 42945
  }
 }
